@@ -59,6 +59,7 @@ Magic Mouthwash prototype files created:
 compounds\magic_mouthwash_kgh\intake.json
 compounds\magic_mouthwash_kgh\ingredients.json
 compounds\magic_mouthwash_kgh\draft\risk_assessment_draft.md
+compounds\magic_mouthwash_kgh\draft\unified_compound_sds_summary_draft.md
 scripts\generate_magic_mouthwash_docx.py
 outputs\magic_mouthwash_kgh_risk_assessment_draft.docx
 outputs\magic_mouthwash_kgh\magic_mouthwash_kgh_risk_assessment_draft_v0_1.docx
@@ -69,6 +70,13 @@ Logo added:
 
 ```text
 pharmacy_profile\logo\wallaces_logo.png
+```
+
+Source planning files created:
+
+```text
+source_library\source_acquisition_plan_magic_mouthwash.md
+source_library\candidate_sources_magic_mouthwash.md
 ```
 
 ## Current Prototype Compound
@@ -102,6 +110,44 @@ The direction discussed with Adel may be:
 * Create a unified compound safety summary inside the run book.
 * Do not claim to replace manufacturer SDS documents unless the pharmacist confirms that wording.
 * Prefer the safer title: “Unified Compound SDS Summary” or “Compound Safety Summary Based on Ingredient SDS Documents.”
+
+## Adel Direction — Source Folder Strategy
+
+Adel confirmed a split structure between generated documents and supporting sources.
+
+The main generated compound documents should live in a dedicated output area and remain pharmacist-reviewable drafts until approved.
+
+Supporting source documents should be stored separately by source type:
+
+* SDS documents in their own folder.
+* OCP / college / NAPRA / regulatory documents in their own folders.
+* Ingredient documents, recipes, monographs, and other supporting materials in separate folders.
+
+The main generated document should contain combined instructions and summarized safety/compliance content, with citations to supporting source files.
+
+Detailed supporting source documents should not be fully copied into the main generated document.
+
+Every downloaded source document must be traceable with:
+
+* original URL
+* downloaded date
+* local file path
+* source type
+* notes
+
+Traceability is tracked in a simple source index file.
+
+### Intended Source Acquisition Workflow
+
+The project should eventually support system-assisted source acquisition.
+
+The system may search for likely SDS, OCP, NAPRA, product monograph, recipe, and other supporting documents, download or save them into the correct `source_library` folders, and record traceability in `source_library\source_index.md`.
+
+The pharmacist or designated reviewer remains responsible for confirming whether each source is acceptable and whether the final generated document is approved.
+
+Sources must not be treated as approved automatically.
+
+AI does not replace pharmacist review.
 
 ## Important Language
 
@@ -157,21 +203,17 @@ Do not start it yet unless the user explicitly asks.
 
 ## Next Best Step
 
-Create a project plan file:
+Review candidate sources for Magic Mouthwash and decide which ones should be downloaded or accepted into the source index.
 
 ```text
-PROJECT_PLAN.md
+Candidate list:
+source_library\candidate_sources_magic_mouthwash.md
+
+Accepted source index:
+source_library\source_index.md
 ```
 
-That file should define the next milestones:
-
-1. Stabilize Magic Mouthwash prototype.
-2. Add Unified Compound SDS Summary draft section.
-3. Collect SDS documents.
-4. Build evidence table from SDS sources.
-5. Update Word run book with source-backed citations.
-6. Review with Adel.
-7. Only later consider RAG/source search automation.
+Do not move candidate sources into source_index.md until Adel/pharmacist confirms they are acceptable.
 
 ## New Chat Prompt
 

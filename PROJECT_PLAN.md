@@ -138,7 +138,43 @@ source_library\product_monographs\
 source_library\pharmacy_sops\
 ```
 
-## Milestone 5 — Build Evidence Table
+## Milestone 5 — Source Folder Structure and Source Index
+
+Status: In progress
+
+Goal:
+
+Create and maintain a stable source folder structure plus a traceability index for downloaded/supporting documents.
+
+Required folders:
+
+* source_library\sds
+* source_library\ocp
+* source_library\napra
+* source_library\product_monographs
+* source_library\ingredient_documents
+* source_library\recipes
+* source_library\pharmacy_sops
+* outputs\main_documents
+
+Required index file:
+
+```text
+source_library\source_index.md
+```
+
+Each source entry should capture:
+
+* source_id
+* source_type
+* topic_or_ingredient
+* local_file_path
+* original_url
+* date_downloaded
+* notes
+* pharmacist_reviewed
+
+## Milestone 6 — Build Evidence Table
 
 Status: Not started
 
@@ -166,7 +202,7 @@ Each evidence item should include:
 * confidence
 * needs_pharmacist_review
 
-## Milestone 6 — Update Run Book With Evidence
+## Milestone 7 — Update Run Book With Evidence
 
 Status: Not started
 
@@ -185,7 +221,7 @@ Do not remove pharmacist review language.
 
 Do not mark final or approved.
 
-## Milestone 7 — Create Reusable Compound Workflow
+## Milestone 8 — Create Reusable Compound Workflow
 
 Status: Not started
 
@@ -201,7 +237,7 @@ Possible future scripts:
 * generate_unified_sds_summary.py
 * generate_runbook_docx.py
 
-## Milestone 8 — Consider RAG Later
+## Milestone 9 — Consider RAG Later
 
 Status: Not started
 
