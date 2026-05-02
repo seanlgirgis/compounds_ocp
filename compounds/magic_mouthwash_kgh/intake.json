@@ -1,0 +1,59 @@
+{
+  "compound_id": "magic_mouthwash_kgh",
+  "compound_name": "MAGIC MOUTHWASH KGH DIPHENHYDRAMINE / NYSTATIN / TETRACYCLINE / DEXAMETHASONE",
+  "pharmacy_name": "Wallaces Drug Store",
+  "pharmacy_location": "Napanee",
+  "dosage_form": "Oral liquid / mouthwash",
+  "route": "Oral mucosal / swish and spit or as directed by prescription",
+  "compound_category": "non-sterile",
+  "source_sample_document": "Non.docx",
+  "ingredients": [
+    {
+      "ingredient_name": "Diphenhydramine HCl",
+      "role": "active ingredient",
+      "strength_or_amount": "120 mL",
+      "source_sds_filename": "SOURCE REQUIRED",
+      "source_monograph_filename": "SOURCE REQUIRED"
+    },
+    {
+      "ingredient_name": "Dexamethasone",
+      "role": "active ingredient",
+      "strength_or_amount": "22 mL",
+      "source_sds_filename": "SOURCE REQUIRED",
+      "source_monograph_filename": "SOURCE REQUIRED"
+    },
+    {
+      "ingredient_name": "Distilled water",
+      "role": "vehicle / diluent",
+      "strength_or_amount": "28 mL",
+      "source_sds_filename": "SOURCE REQUIRED",
+      "source_monograph_filename": "SOURCE REQUIRED"
+    },
+    {
+      "ingredient_name": "Tetracycline",
+      "role": "active ingredient",
+      "strength_or_amount": "3 capsules",
+      "source_sds_filename": "SOURCE REQUIRED",
+      "source_monograph_filename": "SOURCE REQUIRED"
+    },
+    {
+      "ingredient_name": "Nystatin oral solution",
+      "role": "active ingredient",
+      "strength_or_amount": "30 mL",
+      "source_sds_filename": "SOURCE REQUIRED",
+      "source_monograph_filename": "SOURCE REQUIRED"
+    }
+  ],
+  "formula_or_recipe": "Diphenhydramine HCl 120 mL; Dexamethasone 22 mL; Distilled water 28 mL; Tetracycline 3 capsules; Nystatin oral solution 30 mL. SOURCE: sample document Non.docx. Pharmacist must verify exact formulation.",
+  "preparation_method": "SOURCE REQUIRED",
+  "packaging": "SOURCE REQUIRED",
+  "storage": "SOURCE REQUIRED",
+  "beyond_use_date": "SOURCE REQUIRED",
+  "cleaning_notes": "SOURCE REQUIRED",
+  "frequency_of_compounding": "Bi-Weekly",
+  "average_quantity_prepared": "Diphenhydramine HCl 120 mL; Dexamethasone 22 mL; Distilled water 28 mL; Tetracycline 3 capsules; Nystatin oral solution 30 mL",
+  "prepared_by": "SOURCE REQUIRED",
+  "reviewed_by": "SOURCE REQUIRED",
+  "approval_status": "draft_for_pharmacist_review",
+  "notes": "Initial intake created from imperfect sample risk assessment. All values require pharmacist review and source verification before use."
+}

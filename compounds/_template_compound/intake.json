@@ -1,0 +1,30 @@
+{
+  "compound_id": "_template_compound",
+  "compound_name": "SOURCE REQUIRED",
+  "pharmacy_name": "SOURCE REQUIRED",
+  "pharmacy_location": "SOURCE REQUIRED",
+  "dosage_form": "SOURCE REQUIRED",
+  "route": "SOURCE REQUIRED",
+  "compound_category": "non-sterile",
+  "ingredients": [
+    {
+      "ingredient_name": "SOURCE REQUIRED",
+      "role": "SOURCE REQUIRED",
+      "strength_or_amount": "SOURCE REQUIRED",
+      "source_sds_filename": "SOURCE REQUIRED",
+      "source_monograph_filename": "SOURCE REQUIRED"
+    }
+  ],
+  "formula_or_recipe": "SOURCE REQUIRED",
+  "preparation_method": "SOURCE REQUIRED",
+  "packaging": "SOURCE REQUIRED",
+  "storage": "SOURCE REQUIRED",
+  "beyond_use_date": "SOURCE REQUIRED",
+  "cleaning_notes": "SOURCE REQUIRED",
+  "frequency_of_compounding": "SOURCE REQUIRED",
+  "average_quantity_prepared": "SOURCE REQUIRED",
+  "prepared_by": "SOURCE REQUIRED",
+  "reviewed_by": "SOURCE REQUIRED",
+  "approval_status": "draft_for_pharmacist_review",
+  "notes": "This is a template intake file. Do not use as a real compound record."
+}

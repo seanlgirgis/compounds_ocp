@@ -1,0 +1,20 @@
+{
+  "compound_id": "_template_compound",
+  "compound_name": "SOURCE REQUIRED",
+  "evidence_items": [
+    {
+      "evidence_id": "EV-001",
+      "ingredient_name": "SOURCE REQUIRED",
+      "source_type": "SDS",
+      "source_filename": "SOURCE REQUIRED",
+      "source_section": "SOURCE REQUIRED",
+      "source_page": "SOURCE REQUIRED",
+      "evidence_text": "SOURCE REQUIRED",
+      "extracted_claim": "SOURCE REQUIRED",
+      "claim_category": "SOURCE REQUIRED",
+      "confidence": "low",
+      "needs_pharmacist_review": true
+    }
+  ],
+  "notes": "This is a template evidence table. Replace with real source-backed evidence for each compound."
+}

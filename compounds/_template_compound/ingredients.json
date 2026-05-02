@@ -1,0 +1,24 @@
+{
+  "compound_id": "_template_compound",
+  "compound_name": "SOURCE REQUIRED",
+  "ingredients": [
+    {
+      "ingredient_id": "ING-001",
+      "ingredient_name": "SOURCE REQUIRED",
+      "role": "SOURCE REQUIRED",
+      "strength_or_amount": "SOURCE REQUIRED",
+      "physical_form": "SOURCE REQUIRED",
+      "supplier_or_manufacturer": "SOURCE REQUIRED",
+      "sds_available": false,
+      "sds_filename": "SOURCE REQUIRED",
+      "product_monograph_available": false,
+      "product_monograph_filename": "SOURCE REQUIRED",
+      "niosh_status": "SOURCE REQUIRED",
+      "whmis_health_hazard_status": "SOURCE REQUIRED",
+      "requires_ventilation": "SOURCE REQUIRED",
+      "reproductive_toxicity": "SOURCE REQUIRED",
+      "needs_pharmacist_review": true
+    }
+  ],
+  "notes": "This is a template ingredients file. Replace with real ingredient records for each compound."
+}
